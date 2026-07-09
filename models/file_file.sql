@@ -1,0 +1,1 @@
+select name from ods.hr.t1
